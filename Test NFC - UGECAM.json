@@ -1,0 +1,18 @@
+[
+ {
+   "ID": "EQ001",
+   "Serie": 12345,
+   "Inventaire": "UG001",
+   "Annee": 2020,
+   "Lieu": "Toulouse",
+   "Maintenance": "12/01/2026"
+ },
+ {
+   "ID": "EQ002",
+   "Serie": 67890,
+   "Inventaire": "UG002",
+   "Annee": 2021,
+   "Lieu": "Montpellier",
+   "Maintenance": "05/02/2026"
+ }
+]
